@@ -1,0 +1,211 @@
+{
+  "app": {
+    "name": "Asogya Wallet",
+    "tagline": "Health Records Manager"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "family": "Family Members",
+    "hospitals": "Hospitals",
+    "documents": "Documents",
+    "expenses": "Expenses",
+    "reminders": "Medicine Reminders",
+    "insurance": "Insurance",
+    "govtSchemes": "Govt Schemes",
+    "emergencyContacts": "Emergency Contacts",
+    "medicalFolders": "Medical Folders",
+    "diseases": "Medical Folders",
+    "settings": "Settings",
+    "signOut": "Sign out"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "phone": "Phone (optional)",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "createOne": "Create one",
+    "loginLink": "Sign in",
+    "welcome": "Access your health wallet",
+    "startManaging": "Start managing your health records",
+    "selectLanguage": "Preferred Language",
+    "language": {
+      "en": "English",
+      "hi": "Hindi",
+      "gu": "Gujarati"
+    }
+  },
+  "common": {
+    "addNew": "Add new",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "restore": "Restore",
+    "upload": "Upload",
+    "active": "Active",
+    "deleted": "Deleted",
+    "loading": "Loading...",
+    "noData": "No records found",
+    "actions": "Actions",
+    "status": "Status",
+    "date": "Date",
+    "notes": "Notes",
+    "name": "Name",
+    "phone": "Phone",
+    "address": "Address",
+    "description": "Description",
+    "type": "Type",
+    "amount": "Amount",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "dashboard": {
+    "greeting": "Good morning",
+    "subtitle": "Here's your health wallet overview",
+    "familyMembers": "Family Members",
+    "hospitalVisits": "Hospital Visits",
+    "documents": "Documents",
+    "totalSpent": "Total Spent (₹)",
+    "activeReminders": "Active Reminders",
+    "medicalFolders": "Medical Folders",
+    "viewAll": "View all",
+    "addReminder": "Add reminder"
+  },
+  "family": {
+    "title": "Family Members",
+    "subtitle": "Manage your family health profiles",
+    "relation": "Relation",
+    "age": "Age",
+    "bloodGroup": "Blood Group",
+    "medicalNotes": "Medical Notes"
+  },
+  "hospitals": {
+    "title": "Hospitals",
+    "subtitle": "Track your hospital visits and doctors",
+    "hospitalName": "Hospital Name",
+    "doctorName": "Doctor Name",
+    "visitDate": "Visit Date",
+    "specialization": "Specialization"
+  },
+  "documents": {
+    "title": "Documents",
+    "subtitle": "Medical documents with automatic OCR extraction",
+    "documentType": "Document Type",
+    "ocrStatus": "OCR Status",
+    "uploaded": "Uploaded",
+    "tags": "Tags (comma separated)",
+    "selectFile": "File",
+    "uploadDoc": "Upload Document"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "subtitle": "Track your medical expenditure",
+    "category": "Category",
+    "paymentMode": "Payment Mode",
+    "currency": "₹"
+  },
+  "medicalFolders": {
+    "title": "Medical Folders",
+    "subtitle": "Organize your health history by disease or condition",
+    "newFolder": "New Folder",
+    "createFirst": "Create First Folder",
+    "noFolders": "No medical folders yet. Create your first folder to start tracking.",
+    "noDeleted": "No deleted folders.",
+    "diseaseName": "Disease / Condition Name",
+    "diagnosedDate": "Diagnosed Date",
+    "status": "Status",
+    "active": "Active",
+    "recovered": "Recovered",
+    "chronic": "Chronic",
+    "visits": "visits",
+    "docs": "docs",
+    "addRecord": "Add Medical Record",
+    "timeline": "Medical History Timeline",
+    "totalVisits": "Total Visits",
+    "totalDocuments": "Documents",
+    "totalSpent": "Total Spent"
+  },
+  "diseases": {
+    "title": "Medical Folders",
+    "subtitle": "Track health conditions for you and your family",
+    "diseaseName": "Disease Name",
+    "diagnosedDate": "Diagnosed Date"
+  },
+  "reminders": {
+    "title": "Medicine Reminders",
+    "subtitle": "Never miss a dose",
+    "medicineName": "Medicine Name",
+    "dosage": "Dosage",
+    "frequency": "Frequency",
+    "schedule": "Schedule",
+    "startDate": "Start Date",
+    "endDate": "End Date"
+  },
+  "insurance": {
+    "title": "Insurance Vault",
+    "subtitle": "Manage your insurance policies",
+    "provider": "Provider",
+    "policyNumber": "Policy Number",
+    "policyType": "Policy Type",
+    "coverage": "Coverage (₹)",
+    "premium": "Premium (₹)",
+    "expiry": "Expiry"
+  },
+  "govtSchemes": {
+    "title": "Govt Schemes",
+    "subtitle": "Track government health scheme benefits",
+    "schemeName": "Scheme Name",
+    "authority": "Issuing Authority",
+    "eligibility": "Eligibility",
+    "benefits": "Benefits"
+  },
+  "emergencyContacts": {
+    "title": "Emergency Contacts",
+    "subtitle": "People to call in an emergency",
+    "relation": "Relation",
+    "primaryContact": "Mark as Primary Contact",
+    "alternatePhone": "Alternate Phone"
+  },
+  "profile": {
+    "title": "Profile Settings",
+    "updateProfile": "Update Profile",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "language": "Language Preference"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account preferences",
+    "language": "Language",
+    "account": "Account",
+    "changePassword": "Change Password"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "subtitle": "System management and oversight",
+    "stats": "Stats",
+    "users": "Users Management",
+    "activeUsers": "Active Users",
+    "deletedUsers": "Deleted Users",
+    "totalUsers": "Total Users",
+    "totalHospitals": "Hospitals",
+    "totalDocuments": "Documents",
+    "totalExpenses": "Expenses",
+    "dataView": "Data View",
+    "viewProfile": "View Profile",
+    "joined": "Joined",
+    "role": "Role",
+    "logs": "Activity Logs",
+    "trash": "Deleted Data",
+    "settings": "System Settings"
+  }
+}

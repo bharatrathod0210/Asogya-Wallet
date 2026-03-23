@@ -1,0 +1,211 @@
+{
+  "app": {
+    "name": "आरोग्य वॉलेट",
+    "tagline": "स्वास्थ्य रिकॉर्ड प्रबंधक"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "profile": "प्रोफ़ाइल",
+    "family": "परिवार के सदस्य",
+    "hospitals": "अस्पताल",
+    "documents": "दस्तावेज़",
+    "expenses": "खर्च",
+    "reminders": "दवा रिमाइंडर",
+    "insurance": "बीमा",
+    "govtSchemes": "सरकारी योजनाएं",
+    "emergencyContacts": "आपातकालीन संपर्क",
+    "medicalFolders": "मेडिकल फ़ोल्डर",
+    "diseases": "मेडिकल फ़ोल्डर",
+    "settings": "सेटिंग्स",
+    "signOut": "साइन आउट"
+  },
+  "auth": {
+    "signIn": "साइन इन करें",
+    "signUp": "खाता बनाएं",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "name": "पूरा नाम",
+    "phone": "फ़ोन (वैकल्पिक)",
+    "noAccount": "खाता नहीं है?",
+    "hasAccount": "पहले से खाता है?",
+    "createOne": "बनाएं",
+    "loginLink": "साइन इन करें",
+    "welcome": "अपने स्वास्थ्य वॉलेट तक पहुंचें",
+    "startManaging": "अपने स्वास्थ्य रिकॉर्ड प्रबंधित करना शुरू करें",
+    "selectLanguage": "पसंदीदा भाषा",
+    "language": {
+      "en": "English",
+      "hi": "हिंदी",
+      "gu": "ગુજરાતી"
+    }
+  },
+  "common": {
+    "addNew": "नया जोड़ें",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "edit": "संपादित करें",
+    "delete": "हटाएं",
+    "restore": "पुनर्स्थापित करें",
+    "upload": "अपलोड करें",
+    "active": "सक्रिय",
+    "deleted": "हटाया गया",
+    "loading": "लोड हो रहा है...",
+    "noData": "कोई रिकॉर्ड नहीं मिला",
+    "actions": "कार्रवाई",
+    "status": "स्थिति",
+    "date": "तारीख",
+    "notes": "नोट्स",
+    "name": "नाम",
+    "phone": "फ़ोन",
+    "address": "पता",
+    "description": "विवरण",
+    "type": "प्रकार",
+    "amount": "राशि",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "all": "सभी",
+    "yes": "हाँ",
+    "no": "नहीं"
+  },
+  "dashboard": {
+    "greeting": "नमस्ते",
+    "subtitle": "आपके स्वास्थ्य वॉलेट का अवलोकन",
+    "familyMembers": "परिवार के सदस्य",
+    "hospitalVisits": "अस्पताल विजिट",
+    "documents": "दस्तावेज़",
+    "totalSpent": "कुल खर्च (₹)",
+    "activeReminders": "सक्रिय रिमाइंडर",
+    "medicalFolders": "मेडिकल फ़ोल्डर",
+    "viewAll": "सभी देखें",
+    "addReminder": "रिमाइंडर जोड़ें"
+  },
+  "family": {
+    "title": "परिवार के सदस्य",
+    "subtitle": "अपने परिवार की स्वास्थ्य प्रोफ़ाइल प्रबंधित करें",
+    "relation": "संबंध",
+    "age": "आयु",
+    "bloodGroup": "रक्त समूह",
+    "medicalNotes": "चिकित्सा नोट्स"
+  },
+  "hospitals": {
+    "title": "अस्पताल",
+    "subtitle": "अपनी अस्पताल विजिट और डॉक्टर्स को ट्रैक करें",
+    "hospitalName": "अस्पताल का नाम",
+    "doctorName": "डॉक्टर का नाम",
+    "visitDate": "विजिट तारीख",
+    "specialization": "विशेषज्ञता"
+  },
+  "documents": {
+    "title": "दस्तावेज़",
+    "subtitle": "स्वचालित OCR निष्कर्षण के साथ चिकित्सा दस्तावेज़",
+    "documentType": "दस्तावेज़ प्रकार",
+    "ocrStatus": "OCR स्थिति",
+    "uploaded": "अपलोड किया",
+    "tags": "टैग (अल्पविराम से अलग)",
+    "selectFile": "फ़ाइल",
+    "uploadDoc": "दस्तावेज़ अपलोड करें"
+  },
+  "expenses": {
+    "title": "खर्च",
+    "subtitle": "अपने चिकित्सा खर्च को ट्रैक करें",
+    "category": "श्रेणी",
+    "paymentMode": "भुगतान मोड",
+    "currency": "₹"
+  },
+  "medicalFolders": {
+    "title": "मेडिकल फ़ोल्डर",
+    "subtitle": "बीमारी या स्थिति के अनुसार अपना स्वास्थ्य इतिहास व्यवस्थित करें",
+    "newFolder": "नया फ़ोल्डर",
+    "createFirst": "पहला फ़ोल्डर बनाएं",
+    "noFolders": "अभी कोई मेडिकल फ़ोल्डर नहीं है। ट्रैकिंग शुरू करने के लिए पहला फ़ोल्डर बनाएं।",
+    "noDeleted": "कोई हटाया गया फ़ोल्डर नहीं।",
+    "diseaseName": "बीमारी / स्थिति का नाम",
+    "diagnosedDate": "निदान तारीख",
+    "status": "स्थिति",
+    "active": "सक्रिय",
+    "recovered": "ठीक हो गए",
+    "chronic": "दीर्घकालिक",
+    "visits": "विजिट",
+    "docs": "दस्तावेज़",
+    "addRecord": "मेडिकल रिकॉर्ड जोड़ें",
+    "timeline": "मेडिकल इतिहास टाइमलाइन",
+    "totalVisits": "कुल विजिट",
+    "totalDocuments": "दस्तावेज़",
+    "totalSpent": "कुल खर्च"
+  },
+  "diseases": {
+    "title": "मेडिकल फ़ोल्डर",
+    "subtitle": "आपके और आपके परिवार की स्वास्थ्य स्थितियों को ट्रैक करें",
+    "diseaseName": "बीमारी का नाम",
+    "diagnosedDate": "निदान तारीख"
+  },
+  "reminders": {
+    "title": "दवा रिमाइंडर",
+    "subtitle": "कोई खुराक न चूकें",
+    "medicineName": "दवा का नाम",
+    "dosage": "खुराक",
+    "frequency": "आवृत्ति",
+    "schedule": "समय सारिणी",
+    "startDate": "शुरू तारीख",
+    "endDate": "समाप्ति तारीख"
+  },
+  "insurance": {
+    "title": "बीमा वॉल्ट",
+    "subtitle": "अपनी बीमा पॉलिसियाँ प्रबंधित करें",
+    "provider": "प्रदाता",
+    "policyNumber": "पॉलिसी नंबर",
+    "policyType": "पॉलिसी प्रकार",
+    "coverage": "कवरेज (₹)",
+    "premium": "प्रीमियम (₹)",
+    "expiry": "समाप्ति"
+  },
+  "govtSchemes": {
+    "title": "सरकारी योजनाएं",
+    "subtitle": "सरकारी स्वास्थ्य योजनाओं के लाभ को ट्रैक करें",
+    "schemeName": "योजना का नाम",
+    "authority": "जारीकर्ता प्राधिकरण",
+    "eligibility": "पात्रता",
+    "benefits": "लाभ"
+  },
+  "emergencyContacts": {
+    "title": "आपातकालीन संपर्क",
+    "subtitle": "आपातकाल में कॉल करने वाले लोग",
+    "relation": "संबंध",
+    "primaryContact": "प्राथमिक संपर्क के रूप में चिह्नित करें",
+    "alternatePhone": "वैकल्पिक फ़ोन"
+  },
+  "profile": {
+    "title": "प्रोफ़ाइल सेटिंग",
+    "updateProfile": "प्रोफ़ाइल अपडेट करें",
+    "changePassword": "पासवर्ड बदलें",
+    "currentPassword": "वर्तमान पासवर्ड",
+    "newPassword": "नया पासवर्ड",
+    "language": "भाषा प्राथमिकता"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "subtitle": "अपनी खाता प्राथमिकताएं प्रबंधित करें",
+    "language": "भाषा",
+    "account": "खाता",
+    "changePassword": "पासवर्ड बदलें"
+  },
+  "admin": {
+    "title": "एडमिन पैनल",
+    "subtitle": "सिस्टम प्रबंधन और निगरानी",
+    "stats": "आंकड़े",
+    "users": "उपयोगकर्ता प्रबंधन",
+    "activeUsers": "सक्रिय उपयोगकर्ता",
+    "deletedUsers": "हटाए गए उपयोगकर्ता",
+    "totalUsers": "कुल उपयोगकर्ता",
+    "totalHospitals": "अस्पताल",
+    "totalDocuments": "दस्तावेज़",
+    "totalExpenses": "खर्च",
+    "dataView": "डेटा व्यू",
+    "viewProfile": "प्रोफ़ाइल देखें",
+    "joined": "शामिल हुए",
+    "role": "भूमिका",
+    "logs": "गतिविधि लॉग",
+    "trash": "हटाया गया डेटा",
+    "settings": "सिस्टम सेटिंग्स"
+  }
+}

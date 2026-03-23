@@ -1,0 +1,211 @@
+{
+  "app": {
+    "name": "આરોગ્ય વૉલેટ",
+    "tagline": "આરોગ્ય રેકોર્ડ મેનેજર"
+  },
+  "nav": {
+    "dashboard": "ડૅશબોર્ડ",
+    "profile": "પ્રોફાઇલ",
+    "family": "પરિવારના સભ્યો",
+    "hospitals": "હૉસ્પિટલ",
+    "documents": "દસ્તાવેજો",
+    "expenses": "ખર્ચ",
+    "reminders": "દવા રિમાઇન્ડર",
+    "insurance": "વીમો",
+    "govtSchemes": "સરકારી યોજનાઓ",
+    "emergencyContacts": "ઇમર્જન્સી સંપર્ક",
+    "medicalFolders": "મેડિકલ ફોલ્ડર",
+    "diseases": "મેડિકલ ફોલ્ડર",
+    "settings": "સેટિંગ્સ",
+    "signOut": "સાઇન આઉટ"
+  },
+  "auth": {
+    "signIn": "સાઇન ઇન",
+    "signUp": "એકાઉન્ટ બનાવો",
+    "email": "ઈ-મેઈલ",
+    "password": "પાસવર્ડ",
+    "name": "પૂરું નામ",
+    "phone": "ફોન (વૈકલ્પિક)",
+    "noAccount": "એકાઉન્ટ નથી?",
+    "hasAccount": "પહેલેથી એકાઉન્ટ છે?",
+    "createOne": "બનાવો",
+    "loginLink": "સાઇન ઇન",
+    "welcome": "તમારા આરોગ્ય વૉલેટ પર પ્રવેશ કરો",
+    "startManaging": "તમારા આરોગ્ય રેકોર્ડ મેનેજ કરવાનું શરૂ કરો",
+    "selectLanguage": "પ્રિય ભાષા",
+    "language": {
+      "en": "English",
+      "hi": "हिंदी",
+      "gu": "ગુજરાતી"
+    }
+  },
+  "common": {
+    "addNew": "નવું ઉમેરો",
+    "save": "સાચવો",
+    "cancel": "રદ કરો",
+    "edit": "સંપાદિત કરો",
+    "delete": "કાઢી નાખો",
+    "restore": "પુનઃસ્થાપિત કરો",
+    "upload": "અપલોડ",
+    "active": "સક્રિય",
+    "deleted": "કાઢી નાખ્યું",
+    "loading": "લોડ થઈ રહ્યું છે...",
+    "noData": "કોઈ રેકોર્ડ મળ્યો નથી",
+    "actions": "ક્રિયાઓ",
+    "status": "સ્થિતિ",
+    "date": "તારીખ",
+    "notes": "નોંધ",
+    "name": "નામ",
+    "phone": "ફોન",
+    "address": "સરનામું",
+    "description": "વર્ણન",
+    "type": "પ્રકાર",
+    "amount": "રકમ",
+    "search": "શોધો",
+    "filter": "ફિલ્ટર",
+    "all": "બધા",
+    "yes": "હા",
+    "no": "ના"
+  },
+  "dashboard": {
+    "greeting": "નમસ્તે",
+    "subtitle": "તમારા આરોગ્ય વૉલેટનો અવલોકન",
+    "familyMembers": "પરિવારના સભ્યો",
+    "hospitalVisits": "હૉસ્પિટલ મુલાકાત",
+    "documents": "દસ્તાવેજો",
+    "totalSpent": "કુલ ખર્ચ (₹)",
+    "activeReminders": "સક્રિય રિમાઇન્ડર",
+    "medicalFolders": "મેડિકલ ફોલ્ડર",
+    "viewAll": "બધા જુઓ",
+    "addReminder": "રિમાઇન્ડર ઉમેરો"
+  },
+  "family": {
+    "title": "પરિવારના સભ્યો",
+    "subtitle": "તમારા પરિવારની આરોગ્ય પ્રોફાઇલ મેનેજ કરો",
+    "relation": "સંબંધ",
+    "age": "ઉંમર",
+    "bloodGroup": "રક્ત જૂથ",
+    "medicalNotes": "તબીબી નોંધ"
+  },
+  "hospitals": {
+    "title": "હૉસ્પિટલ",
+    "subtitle": "તમારી હૉસ્પિટલ મુલાકાત અને ડૉક્ટર ટ્રૅક કરો",
+    "hospitalName": "હૉસ્પિટલનું નામ",
+    "doctorName": "ડૉક્ટરનું નામ",
+    "visitDate": "મુલાકાત તારીખ",
+    "specialization": "વિશેષતા"
+  },
+  "documents": {
+    "title": "દસ્તાવેજો",
+    "subtitle": "ઑટોમૅટિક OCR સાથે તબીબી દસ્તાવેજો",
+    "documentType": "દસ્તાવેજ પ્રકાર",
+    "ocrStatus": "OCR સ્થિતિ",
+    "uploaded": "અપલોડ",
+    "tags": "ટૅગ (અલ્પવિરામ અલગ)",
+    "selectFile": "ફાઇલ",
+    "uploadDoc": "દસ્તાવેજ અપલોડ"
+  },
+  "expenses": {
+    "title": "ખર્ચ",
+    "subtitle": "તમારો તબીબી ખર્ચ ટ્રૅક કરો",
+    "category": "કૅટેગરી",
+    "paymentMode": "ચૂકવણી મોડ",
+    "currency": "₹"
+  },
+  "medicalFolders": {
+    "title": "મેડિકલ ફોલ્ડર",
+    "subtitle": "બીમારી અથવા સ્થિતિ અનુસાર તમારો આરોગ્ય ઇતિહાસ ગોઠવો",
+    "newFolder": "નવો ફોલ્ડર",
+    "createFirst": "પ્રથમ ફોલ્ડર બનાવો",
+    "noFolders": "હજી કોઈ મેડિકલ ફોલ્ડર નથી. ટ્રૅકિંગ શરૂ કરવા પ્રથમ ફોલ્ડર બનાવો.",
+    "noDeleted": "કોઈ કાઢી નાખ્યો ફોલ્ડર નથી.",
+    "diseaseName": "બીમારી / સ્થિતિ નું નામ",
+    "diagnosedDate": "નિદાન તારીખ",
+    "status": "સ્થિતિ",
+    "active": "સક્રિય",
+    "recovered": "સ્વસ્થ",
+    "chronic": "ક્રોનિક",
+    "visits": "મુલાકાત",
+    "docs": "દસ્તાવેજ",
+    "addRecord": "મેડિકલ રેકોર્ડ ઉમેરો",
+    "timeline": "મેડિકલ ઇતિહાસ ટાઇમલાઇન",
+    "totalVisits": "કુલ મુલાકાત",
+    "totalDocuments": "દસ્તાવેજો",
+    "totalSpent": "કુલ ખર્ચ"
+  },
+  "diseases": {
+    "title": "મેડિકલ ફોલ્ડર",
+    "subtitle": "તમારી અને પરિવારની આરોગ્ય સ્થિતિ ટ્રૅક કરો",
+    "diseaseName": "બીમારી નું નામ",
+    "diagnosedDate": "નિદાન તારીખ"
+  },
+  "reminders": {
+    "title": "દવા રિમાઇન્ડર",
+    "subtitle": "કોઈ ડોઝ ચૂકશો નહીં",
+    "medicineName": "દવાનું નામ",
+    "dosage": "ડોઝ",
+    "frequency": "આવૃત્તિ",
+    "schedule": "સમયપત્રક",
+    "startDate": "શરૂ તારીખ",
+    "endDate": "સમાપ્તિ તારીખ"
+  },
+  "insurance": {
+    "title": "વીમા વૉલ્ટ",
+    "subtitle": "તમારી વીમા પૉલિસી મેનેજ કરો",
+    "provider": "પ્રદાતા",
+    "policyNumber": "પૉલિસી નંબર",
+    "policyType": "પૉલિસી પ્રકાર",
+    "coverage": "કવરેજ (₹)",
+    "premium": "પ્રીમિયમ (₹)",
+    "expiry": "સમાપ્તિ"
+  },
+  "govtSchemes": {
+    "title": "સરકારી યોજનાઓ",
+    "subtitle": "સરકારી આરોગ્ય યોજના લાભ ટ્રૅક કરો",
+    "schemeName": "યોજના નામ",
+    "authority": "જારી કર્તા",
+    "eligibility": "પાત્રતા",
+    "benefits": "લાભ"
+  },
+  "emergencyContacts": {
+    "title": "ઇમર્જન્સી સંપર્ક",
+    "subtitle": "ઇમર્જન્સીમાં ફોન કરવાના લોકો",
+    "relation": "સંબંધ",
+    "primaryContact": "પ્રાથમિક સંપર્ક તરીકે ચિહ્નિત કરો",
+    "alternatePhone": "વૈકલ્પિક ફોન"
+  },
+  "profile": {
+    "title": "પ્રોફાઇલ સેટિંગ",
+    "updateProfile": "પ્રોફાઇલ અપડેટ",
+    "changePassword": "પાસવર્ડ બદલો",
+    "currentPassword": "વર્તમાન પાસવર્ડ",
+    "newPassword": "નવો પાસવર્ડ",
+    "language": "ભાષા પ્રાધાન્ય"
+  },
+  "settings": {
+    "title": "સેટિંગ્સ",
+    "subtitle": "તમારી એકાઉન્ટ પ્રાધાન્યતા મેનેજ કરો",
+    "language": "ભાષા",
+    "account": "એકાઉન્ટ",
+    "changePassword": "પાસવર્ડ બદલો"
+  },
+  "admin": {
+    "title": "એડમિન પૅનલ",
+    "subtitle": "સિસ્ટમ મેનેજમેન્ટ અને દેખરેખ",
+    "stats": "આંકડા",
+    "users": "વપરાશકર્તા વ્યવસ્થાપન",
+    "activeUsers": "સક્રિય વપરાશકર્તા",
+    "deletedUsers": "કાઢી નાખ્યા",
+    "totalUsers": "કુલ વપરાશકર્તા",
+    "totalHospitals": "હૉસ્પિટલ",
+    "totalDocuments": "દસ્તાવેજો",
+    "totalExpenses": "ખર્ચ",
+    "dataView": "ડેટા વ્યૂ",
+    "viewProfile": "પ્રોફાઇલ જુઓ",
+    "joined": "જોડાયા",
+    "role": "ભૂમિકા",
+    "logs": "પ્રવૃત્તિ લૉગ",
+    "trash": "કાઢી નાખ્યો ડેટા",
+    "settings": "સિસ્ટમ સેટિંગ્સ"
+  }
+}
